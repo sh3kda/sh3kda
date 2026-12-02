@@ -4,7 +4,7 @@
   <p>Open to Internship / Junior opportunities</p>
 
   <a href="https://skillicons.dev" target="_blank">
-    <img src="https://skillicons.dev/icons?i=java,angular,ts,svelte,py,linux,bash&theme=dark" alt="Core Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=java,angular,svelte,linux,bash,mysql&theme=dark" alt="Core Tech Stack" />
   </a>
 </div>
 
