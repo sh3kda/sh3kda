@@ -1,18 +1,18 @@
 <div align="center">
-  <p><b>Fullstack Developer (Java / UX & Architecture)</b></p>
-  <p><i>Designing and building apps focused on what clients actually need.</i></p>
+  <p><b>Fullstack Developer | Client Solutions</b></p>
+  <p><i>Building and deploying web apps tailored to what clients actually need.</i></p>
   <p>Open to Internship / Junior opportunities</p>
 
   <a href="https://skillicons.dev" target="_blank">
-    <img src="https://skillicons.dev/icons?i=java,spring,angular,svelte,figma,linux,mysql&theme=dark" alt="Core Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=java,spring,ts,py,angular,svelte,figma,linux,mysql&theme=dark" alt="Core Tech Stack" />
   </a>
 </div>
 
 <br/>
 
-- **End-to-End Builder:** I handle projects from initial concept and system architecture through UI/UX design to deployment.
-- **Tech & Client Bridge:** Currently a 2nd-year Electronic Information Processing (IT) student at Jagiellonian University, combining technical studies with a prior background in marketing & PR to translate business requirements into working software.
-- **Current Focus:** Strong practical foundation in **UI/UX design** and frontend, currently doubling down on **Java backend and Spring Boot**.
+- **Client-Focused Delivery:** I handle projects from gathering requirements and planning architecture through implementation to deployment.
+- **Tech & Business Background:** 2nd-year Electronic Information Processing (IT) student at Jagiellonian University with a prior degree in Marketing & PR — I translate business goals into working software without getting lost in translation.
+- **Stack & Practical UX:** Focused on **Java (Spring Boot)**, **TypeScript (Angular, Svelte)**, and **Python** (automation/scraping), backed by hands-on **UI/UX** skills to deliver clean, usable interfaces without hand-holding.
 
 ---
 
